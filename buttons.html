@@ -1,0 +1,61 @@
+<!--here button is working as css selector and is targeting  elements-->
+<style>
+    .subscribe-button{
+        background-color:rgb(200, 0, 0);
+       color:white;
+       border:none;
+       height:36px;
+       width:105px;
+       border-radius:2px;
+       cursor:pointer;
+       margin-right:8px; 
+       transition:opacity 0.15s;
+    }
+    .subscribe-button:hover{
+        opacity:0.5;
+    }
+    .subscribe-button:active{
+        opacity:0.4;
+    }
+    .join-button{
+        background-color:white;
+        border-color:rgb(41, 125, 228);
+        border-style:solid;
+        color:blue;
+        border-radius:2px;
+        height:35px;
+        width:60px;
+        cursor:pointer;
+        transition:color 0.15s;
+        transition:background-color 0.15s;
+    }
+    .join-button:hover{
+        background-color:rgb(41, 125, 228);
+        color:white;
+
+    }
+    .join-button:active{
+        opacity:0.7;
+    }
+    .tweet-button{
+        background-color:rgb(69, 129, 251);
+        color:white;
+        height:35px;
+        width:75px;
+        border-radius:60px;
+        border-style:solid;
+        border-color:rgb(37, 142, 213);
+        font-weight:bold;
+        font-size:15px;
+        cursor:pointer;
+        margin-left:8px;
+        
+    }
+    .tweet-button:hover{
+        box-shadow: 10 10 10 rgba(0,0,0.15);
+    }
+</style>
+
+<button class="subscribe-button">SUBSCRIBE</button>
+<button class="join-button">JOIN</button>
+<button class="tweet-button">Tweet</button>
