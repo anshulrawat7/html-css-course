@@ -1,5 +1,4 @@
-<!--here button is working as css selector and is targeting  elements-->
-<style>
+
     .subscribe-button{
         background-color:rgb(200, 0, 0);
        color:white;
@@ -54,8 +53,3 @@
     .tweet-button:hover{
         box-shadow: 10 10 10 rgba(0,0,0.15);
     }
-</style>
-
-<button class="subscribe-button">SUBSCRIBE</button>
-<button class="join-button">JOIN</button>
-<button class="tweet-button">Tweet</button>
